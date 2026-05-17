@@ -6,20 +6,22 @@
 
 ## Demo Access
 
-Resident User  
-email: demo@helvetia.com  
-password: demo123
+Resident User
+email: demo@helvetia.com
+password: demo4747
 
-Security User  
-email: guard@helvetia.com  
-password: demo123
+Security User
+email: guard@helvetia.com
+password: demo4747
+
 
 ## Description
 
 A system for managing access in gated communities, designed to monitor and log every entry quickly, easily, and securely.
 
-<img src="/assets/list.png" width="40%">
-<img src="/assets/form.png" width="40%">
+<img src="/assets/list.png" width="35%">
+<img src="/assets/form.png" width="35%">
+
 While I was working as an administrative employee in a gated community, I noticed guest access could be handled in a more efficient way. Because I worked directly with those processes, I had a clear understanding of the operational pain points.
 
 That’s how I came up with Helvetia. A system for managing access in gated communities, designed to monitor and log every entry quickly, easily, and securely.
