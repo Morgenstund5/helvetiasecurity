@@ -7,12 +7,12 @@
 ## Demo Access
 
 Resident User
-email: demo@helvetia.com
-password: demo4747
+- Email: demo@helvetia.com
+- Password: demo4747
 
 Security User
-email: guard@helvetia.com
-password: demo4747
+- Email: guard@helvetia.com
+- Password: demo4747
 
 
 ## Description
