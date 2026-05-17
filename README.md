@@ -1,6 +1,8 @@
 # Helvetia Security
 
-🔗 Live Demo: helvetiasecurity.com
+🔗 Live Demo: [helvetiasecurity.com](https://www.helvetiasecurity.com/)
+
+A system for managing access in gated communities, designed to monitor and log every entry quickly, easily, and securely.
 
 <img src="/assets/logo.png" width="40%">
 
@@ -16,8 +18,6 @@ Security User
 
 
 ## Description
-
-A system for managing access in gated communities, designed to monitor and log every entry quickly, easily, and securely.
 
 <img src="/assets/list.png" width="35%">
 <img src="/assets/form.png" width="35%">
